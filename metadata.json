@@ -1,0 +1,6 @@
+{
+  "name": "TexnoMarkaz — Kompyuter, Smartfon va Aksessuarlar Doʻkoni",
+  "description": "Ishonchli noutbuklar, smartfonlar, stol kompyuterlari va original aksessuarlar doʻkoni. Rasmiy kafolat va Oʻzbekiston boʻylab tez yetkazib berish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
